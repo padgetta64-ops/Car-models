@@ -1,0 +1,8 @@
+Model Information:
+* title:	Jeep Grand Wagoneer (1991)
+* source:	https://sketchfab.com/3d-models/jeep-grand-wagoneer-1991-8efea05e4eec410c97ee17a02786af92
+* author:	geyges (https://sketchfab.com/geyges)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works
